@@ -1,0 +1,8 @@
+# Word 正文与可编辑公式；仅依赖本技能目录，不需要 sources。
+python-docx>=1.1.0
+latex2mathml>=3.77.0
+
+# 可选：源稿含 Mermaid 时转为 PNG，使用本机 Chrome / Edge 或已有 Chromium。
+# playwright>=1.40.0
+# 可选：OMML 失败时，用 --math-render 生成公式 PNG。
+# matplotlib

@@ -1,0 +1,4 @@
+interface:
+  display_name: "专利ask"
+  short_description: "确认深度学习模型及其技术应用发明专利的实施细节、保护范围与写作口径"
+  default_prompt: "请使用 $patent-ask，依据已确认的创新点定位单，与我确认深度学习模型及其技术应用发明专利的实施细节和写作口径。"

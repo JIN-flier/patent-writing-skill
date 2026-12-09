@@ -1,0 +1,4 @@
+interface:
+  display_name: "专利build"
+  short_description: "依据确认单，生成深度学习模型及其技术应用发明专利的 Word 交底书与权利要求书"
+  default_prompt: "请使用 $patent-build，依据本案已确认的创新点定位单和写作确认单，生成深度学习模型及其技术应用发明专利的 Word（.docx）交底书与权利要求书。"
